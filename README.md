@@ -1,5 +1,7 @@
 # klayout
 
+klayout is an open source tool of IC layout which is similar to Cadence virtuoso. 
+
 This repository will hold the main sources for the KLayout project.
 
 Plugins can be included into the "plugins" directory from external sources.
